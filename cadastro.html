@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Area cadastro</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css"
+    integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg=="
+    crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="/css/cadastro.css">
+  <script src="/js/mascote.js" defer></script>
+  <script src="/js/cadastro.js" defer></script>
+</head>
+<body>
+  <div class="cursor"></div>
+
+  <!-- mascote -->
+  <section class="avatar" aria-hidden="true">
+    <div class="cena">
+    <div class="balao" id="balao"><span id="balaoTexto"></span></div>
+
+    <svg id="mascote" viewBox="0 0 480 420" xmlns="http://www.w3.org/2000/svg">
+      <ellipse id="sombra" cx="240" cy="408" rx="130" ry="9" fill="#7c3aed" opacity=".3"/>
+
+      <g id="v">
+        <g id="inclinar">
+          <image href="/img/mascote.png" x="0" y="0" width="480" height="400"/>
+
+          <!-- olhos abertos -->
+          <g id="olhosAbertos">
+            <g transform="translate(110 70)">
+              <circle r="27" fill="#fff"/>
+              <g class="pupila">
+                <circle r="12" fill="#1b0f3a"/>
+                <circle cx="4" cy="-4" r="4" fill="#fff"/>
+              </g>
+            </g>
+            <g transform="translate(355 70)">
+              <circle r="27" fill="#fff"/>
+              <g class="pupila">
+                <circle r="12" fill="#1b0f3a"/>
+                <circle cx="4" cy="-4" r="4" fill="#fff"/>
+              </g>
+            </g>
+          </g>
+
+          <!-- olhos espremidos -->
+          <g id="olhosFechados" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round" stroke-linejoin="round">
+            <polyline points="92,48 124,70 92,92"/>
+            <polyline points="373,48 341,70 373,92"/>
+          </g>
+
+          <!-- olhos felizes -->
+          <g id="olhosFelizes" fill="none" stroke="#fff" stroke-width="8" stroke-linecap="round">
+            <path d="M84 84 Q110 48 136 84"/>
+            <path d="M329 84 Q355 48 381 84"/>
+          </g>
+
+          <!-- gotas saindo dos olhos -->
+          <g id="gotas" fill="#7dd3fc">
+            <g transform="translate(92 98) scale(1.5)"><path class="gota" d="M0 -10 Q8 2 0 9 Q-8 2 0 -10Z"/></g>
+            <g transform="translate(126 98) scale(1.5)"><path class="gota" d="M0 -10 Q8 2 0 9 Q-8 2 0 -10Z"/></g>
+            <g transform="translate(339 98) scale(1.5)"><path class="gota" d="M0 -10 Q8 2 0 9 Q-8 2 0 -10Z"/></g>
+            <g transform="translate(373 98) scale(1.5)"><path class="gota" d="M0 -10 Q8 2 0 9 Q-8 2 0 -10Z"/></g>
+          </g>
+        </g>
+      </g>
+    </svg>
+    </div>
+  </section>
+
+  <!--formulário de cadastro -->
+  <main class="painel">
+    <form class="cadastro" id="form" novalidate>
+      <div class="area-titulo">
+        <i class="fa-solid fa-pen-to-square" aria-hidden="true"></i>
+        <h1>Area para cadastro</h1>
+      </div>
+
+      <div class="area-criacao-email">
+        <p>Cadastro email</p>
+        <input type="email" id="email" placeholder="Email para cadastro" aria-label="E-mail" autocomplete="email">
+      </div>
+
+      <div class="area-usuario">
+        <p>Cadastro usuario</p>
+        <input type="text" id="usuario" placeholder="crie o nome de usuario" aria-label="Usuário" autocomplete="username">
+      </div>
+      <hr>
+
+      <div class="area-senha">
+        <p>Criar senha</p>
+        <div class="campo-senha">
+          <input type="password" id="senha" placeholder="senha" aria-label="Senha" autocomplete="new-password">
+          <button type="button" class="olho" data-alvo="senha" aria-label="Mostrar ou ocultar senha">
+            <i class="fa-solid fa-eye" aria-hidden="true"></i>
+          </button>
+        </div>
+
+        <p>Confirmar senha</p>
+        <div class="campo-senha">
+          <input type="password" id="confirmar-senha" placeholder="senha" aria-label="Confirmar senha" autocomplete="new-password">
+          <button type="button" class="olho" data-alvo="confirmar-senha" aria-label="Mostrar ou ocultar senha">
+            <i class="fa-solid fa-eye" aria-hidden="true"></i>
+          </button>
+        </div>
+      </div>
+
+      <p id="aviso-senha" aria-live="polite"></p>
+
+      <div class="area-botao">
+        <button type="submit">Cadastrar</button>
+        <a href="login.html">Ja possui cadastro?</a>
+      </div>
+    </form>
+  </main>
+</body>
+</html>
