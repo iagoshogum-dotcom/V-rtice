@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Login — Vertice</title>
+  <link rel="stylesheet" href="/css/login.css" />
+</head>
+<body>
+  <div class="auth-wrapper">
+    <header class="auth-topbar">
+      <a href="login.html" class="brand">
+        <span class="brand-badge">V</span>
+        <span>VERTICE</span>
+      </a>
+      <button type="button" class="theme-toggle" data-theme-toggle>Modo Claro</button>
+    </header>
+
+    <main class="auth-container">
+      <div class="auth-header">
+        <h1>Entrar na Vertice</h1>
+        <p>Acesse suas aulas e acompanhe sua evolução no mercado.</p>
+      </div>
+
+      <div id="loginAlert" class="alert" role="alert"></div>
+
+      <form id="loginForm" novalidate>
+        <div class="form-group">
+          <label for="loginEmail">E-mail</label>
+          <input type="email" id="loginEmail" class="form-control" placeholder="voce@exemplo.com" required />
+        </div>
+
+        <div class="form-group">
+          <label for="loginSenha">Senha</label>
+          <input type="password" id="loginSenha" class="form-control" placeholder="••••••••" required />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Entrar</button>
+        <button type="button" id="demoLoginBtn" class="btn btn-secondary">Acesso rápido (Conta Demo)</button>
+      </form>
+
+      <div class="auth-footer">
+        Ainda não tem conta? <a href="cadastro.html">Criar cadastro</a>
+      </div>
+    </main>
+
+    <div></div>
+  </div>
+
+  <script src="/js/login.js"></script>
+</body>
+</html>

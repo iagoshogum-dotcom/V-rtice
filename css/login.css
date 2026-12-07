@@ -1,0 +1,232 @@
+/* VARIÁVEIS E RESET (mesmas do cadastro) */
+
+:root{
+    --roxo: rgb(141, 9, 158);
+    --texto: rgb(247,253,251);
+    --suave: rgb(227, 216, 233);
+    --fundo: #f4ebf7;
+    --fundo2: #20062c;
+    --fundo3: black;
+    --borda: #4b1c5e;
+  }
+  
+  *{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  body{
+    min-height: 100vh;
+    font-family: "Inter", sans-serif;
+    background: var(--fundo3);
+    color: var(--texto);
+    line-height: 1.5;
+  }
+  
+  
+  /* ESTRUTURA DA TELA */
+  
+  .auth-wrapper{
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 24px;
+  }
+  
+  .auth-topbar{
+    width: 100%;
+    max-width: 1120px;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+  
+  .brand{
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: -.02em;
+  }
+  
+  .brand-badge{
+    width: 36px;
+    height: 36px;
+    border-radius: 10px;
+    display: grid;
+    place-items: center;
+    background: var(--roxo);
+    color: #fff;
+    font-weight: 900;
+  }
+  
+  
+  /* CARD DO LOGIN */
+  
+  .auth-container{
+    width: 100%;
+    max-width: 440px;
+    margin: 32px auto;
+    padding: 32px;
+    background: var(--fundo2);
+    border: 1px solid var(--borda);
+    border-radius: 16px;
+  }
+  
+  .auth-header{
+    margin-bottom: 24px;
+  
+    h1{
+      font-family: "Plus Jakarta Sans", sans-serif;
+      font-size: 1.5rem;
+      font-weight: 800;
+      letter-spacing: -.02em;
+      margin-bottom: 6px;
+    }
+  
+    p{
+      color: var(--suave);
+      font-size: .9rem;
+    }
+  }
+  
+  
+  /* CAMPOS */
+  
+  .form-group{
+    margin-bottom: 16px;
+  
+    label{
+      display: block;
+      margin-bottom: 6px;
+      font-size: .85rem;
+      font-weight: 600;
+      color: var(--suave);
+    }
+  }
+  
+  .form-control{
+    width: 100%;
+    padding: 12px 14px;
+    background: var(--fundo3);
+    color: var(--texto);
+    border: 1px solid var(--borda);
+    border-radius: 8px;
+    font: inherit;
+  
+    &::placeholder{
+      color: #edd7ff;
+      opacity: .6;
+    }
+  
+    &:focus-visible{
+      outline: 2px solid var(--roxo);
+      outline-offset: 2px;
+      border-color: var(--roxo);
+    }
+  }
+  
+  
+  /* LINKS E BOTÕES */
+  
+  a{
+    color: var(--roxo);
+    text-decoration: none;
+    font-weight: 600;
+  
+    &:hover{
+      text-decoration: underline;
+    }
+  
+    &:focus-visible{
+      outline: 2px solid var(--roxo);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+  }
+  
+  .btn{
+    width: 100%;
+    padding: 12px;
+    border: 0;
+    border-radius: 8px;
+    cursor: pointer;
+    font: inherit;
+    font-weight: 600;
+  
+    &:hover{
+      filter: brightness(1.1);
+    }
+  
+    &:focus-visible{
+      outline: 2px solid var(--roxo);
+      outline-offset: 3px;
+    }
+  }
+  
+  .btn-primary{
+    background: var(--roxo);
+    color: #fff;
+  }
+  
+  .btn-secondary{
+    margin-top: 10px;
+    background: transparent;
+    color: var(--texto);
+    border: 1px solid var(--borda);
+  }
+  
+  
+  /* MENSAGENS DE ERRO E SUCESSO */
+  
+  .alert{
+    display: none;
+    margin-bottom: 16px;
+    padding: 11px 14px;
+    border-radius: 8px;
+    font-size: .88rem;
+  
+    &.show{
+      display: block;
+    }
+  }
+  
+  .alert-error{
+    background: rgba(239, 68, 68, .14);
+    border: 1px solid rgba(239, 68, 68, .4);
+    color: #fca5a5;
+  }
+  
+  .alert-success{
+    background: rgba(16, 185, 129, .14);
+    border: 1px solid rgba(16, 185, 129, .4);
+    color: #6ee7b7;
+  }
+  
+  .auth-footer{
+    margin-top: 20px;
+    text-align: center;
+    font-size: .9rem;
+    color: var(--suave);
+  }
+  
+  
+  /* CELULAR */
+  
+  @media (max-width: 760px){
+    .auth-container{
+      padding: 24px 20px;
+    }
+  }
+  
+  @media (prefers-reduced-motion: reduce){
+    *{
+      animation: none !important;
+      transition-duration: .01s !important;
+    }
+  }
