@@ -74,7 +74,7 @@ body{
   height: 15px;
   display: block;
   border-radius: 50%;
-  position: absolute;
+  position: fixed;
   background-color: var(--roxo);
   pointer-events: none;
   z-index: 9999;
@@ -121,7 +121,7 @@ body{
 }
 
 .rastro{
-  position: absolute;
+  position: fixed;
   width: 8px;
   height: 8px;
   background-color: var(--cor-rastro, var(--roxo));
@@ -437,11 +437,12 @@ input[type="password"]{
   border: 1px solid var(--borda);
   border-radius: 8px;
   font: inherit;
-  opacity: 0.3;
+  opacity: 0.5;
 }
 
 input::placeholder{
   color: #edd7ff;
+  opacity: .4;
 }
 
 input:focus-visible{
@@ -450,12 +451,28 @@ input:focus-visible{
   border-color: var(--roxo);
 }
 
-#aviso-senha{
-  font-size: 1rem;
-  font-family: "Plus Jakarta Sans", sans-serif;
-  text-align: center;
-  min-height: 1.2em;
-  margin-bottom: 10px;
+/* aviso */
+.alert{
+  display: none;
+  padding: 11px 14px;
+  border-radius: 8px;
+  font-size: .88rem;
+
+  &.show{
+    display: block;
+  }
+}
+
+.alert-error{
+  background: rgba(239, 68, 68, .14);
+  border: 1px solid rgba(239, 68, 68, .4);
+  color: #fca5a5;
+}
+
+.alert-success{
+  background: rgba(16, 185, 129, .14);
+  border: 1px solid rgba(16, 185, 129, .4);
+  color: #6ee7b7;
 }
 
 
@@ -507,6 +524,21 @@ button{
   }
 }
 
+/* transição*/
+
+
+@view-transition{
+  navigation: auto;
+}
+
+html.fb body{
+  animation: .45s cubic-bezier(.2, .8, .2, 1) both entrar;
+}
+
+html.fb-saindo body{
+  animation: .3s ease both sair;
+}
+
 
 /* CELULAR */
 @media (max-width: 760px){
@@ -532,5 +564,13 @@ button{
   *{
     animation: none !important;
     transition-duration: .01s !important;
+  }
+}
+
+@media (prefers-reduced-motion: reduce){
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*){
+    animation: none !important;
   }
 }

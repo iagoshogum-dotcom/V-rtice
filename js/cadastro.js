@@ -298,6 +298,13 @@
 
 /* sistema cadastro */
 
+
+function mostrarAviso(texto, tipo = 'error'){
+    avisoCad.textContent = texto
+    avisoCad.className = `alert show alert-${tipo}`
+}
+
+
 const formCad = document.getElementById('form')
 const avisoCad = document.getElementById('aviso-senha')
 const confirmarSenha = document.getElementById('confirmar-senha')
@@ -313,14 +320,12 @@ formCad.addEventListener('submit', (e) => {
     const senhaDigitada = senha.value 
 
     if (!nomeUsuario || !emailDigitado || !senhaDigitada) {
-        avisoCad.textContent = 'Preencha todos os campos!'
-        avisoCad.style.color = 'red' 
+       mostrarAviso('Preencha todos os campos!')
         return 
     }
 
     if (senhaDigitada !== confirmarSenha.value) {
-        avisoCad.textContent = 'As senhas não coincidem!' 
-        avisoCad.style.color = 'red' 
+        mostrarAviso('As senhas não coincidem!') 
         return 
     }
 
@@ -328,13 +333,11 @@ formCad.addEventListener('submit', (e) => {
     const emailExiste   = BD_USUARIOS.some((u) => u.email === emailDigitado) 
 
     if (usuarioExiste) {
-        avisoCad.textContent = 'Usuário já cadastrado!' 
-        avisoCad.style.color = 'red' 
+        mostrarAviso('Usuário já cadastrado!')
         return 
     }
     if (emailExiste) {
-        avisoCad.textContent = 'E-mail já cadastrado!' 
-        avisoCad.style.color = 'red' 
+        mostrarAviso('E-mail já cadastrado!') 
         return 
     }
 
@@ -346,9 +349,8 @@ formCad.addEventListener('submit', (e) => {
     localStorage.setItem(keyBanco, JSON.stringify(BD_USUARIOS)) 
 
     formCad.reset() 
-    avisoCad.textContent = 'Cadastro realizado com sucesso!' 
+    mostrarAviso('Cadastro realizado com sucesso!', 'success')
     ficarFeliz()
-    avisoCad.style.color = 'green'
      setTimeout(() => {
         window.location.href = 'login.html'
 },3000)})
