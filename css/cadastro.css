@@ -20,7 +20,7 @@
 body{
   min-height: 100vh;
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: 1fr 35%;
   font-family: "Inter", sans-serif;
   background: var(--fundo);
   color: var(--texto);
@@ -366,6 +366,10 @@ body{
   border: 1px solid var(--borda);
   
 
+}
+
+#icone.verde{
+  color: green;
 }
 
 .area-titulo{
