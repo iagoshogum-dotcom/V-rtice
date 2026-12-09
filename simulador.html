@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Simulador — Invest V</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="/css/telaPrincipal.css">
+  <link rel="stylesheet" href="/css/transicao.css">
+  <script src="/js/progresso.js"></script>
+  <script src="/js/transicao.js" defer></script>
+  <script src="/js/menu.js" defer></script>
+  <script src="/js/simulador.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <aside id="menu" class="menu"></aside>
+
+    <main class="conteudo">
+      <header class="topo">
+        <div>
+          <h1>Simulador de bolsa</h1>
+          <p>Os preços mudam a cada segundo, como numa bolsa. Dinheiro de treino.</p>
+        </div>
+        <div class="resumo"><div><span>Saldo disponível</span><strong id="saldo" class="verde"></strong></div></div>
+      </header>
+
+      <section class="bolsa">
+        <div class="ativos" id="ativos"></div>
+
+        <div class="negocio">
+          <div>
+            <span class="etiqueta" id="nome"></span>
+            <div id="preco"></div>
+            <small id="variacao"></small>
+          </div>
+
+          <canvas id="grafico"></canvas>
+
+          <div class="ordem">
+            <input type="number" id="qtd" min="1" step="1" value="1">
+            <button type="button" id="comprar">Comprar</button>
+            <button type="button" id="vender">Vender</button>
+            <span id="posicao"></span>
+          </div>
+          <p id="msg"></p>
+        </div>
+      </section>
+
+      <h2 class="secao">Suas posições</h2>
+      <div class="tabela-wrap">
+        <table>
+          <thead><tr><th>Ativo</th><th class="num">Qtd</th><th class="num">Preço médio</th><th class="num">Preço atual</th><th class="num">Resultado</th></tr></thead>
+          <tbody id="posicoes"></tbody>
+        </table>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

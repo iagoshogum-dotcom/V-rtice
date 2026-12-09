@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aprender — Invest V</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="/css/telaPrincipal.css">
+  <link rel="stylesheet" href="/css/transicao.css">
+  <script src="/js/progresso.js"></script>
+  <script src="/js/transicao.js" defer></script>
+  <script src="/js/menu.js" defer></script>
+  <script src="/js/aprender.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <aside id="menu" class="menu"></aside>
+
+    <main class="conteudo">
+      <header class="topo">
+        <div>
+          <h1>Aprender</h1>
+          <p>Escolha uma aula da trilha ou pesquise pelo nome.</p>
+        </div>
+      </header>
+
+      <input type="search" id="busca" placeholder="Pesquisar aulas pelo nome...">
+      <section class="grade" id="lista"></section>
+      <p class="vazio" id="semResultado" hidden>Nenhuma aula encontrada.</p>
+    </main>
+  </div>
+</body>
+</html>

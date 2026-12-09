@@ -1,0 +1,50 @@
+@view-transition{
+  navigation: auto;
+}
+
+@keyframes sair{
+  to{
+    opacity: 0;
+    transform: translateY(-12px) scale(.985);
+  }
+}
+
+@keyframes entrar{
+  from{
+    opacity: 0;
+    transform: translateY(16px) scale(.985);
+  }
+}
+
+::view-transition-old(root){
+  animation: .3s ease both sair;
+}
+
+::view-transition-new(root){
+  animation: .45s cubic-bezier(.2, .8, .2, 1) both entrar;
+}
+
+#mascote{
+  view-transition-name: mascote;
+}
+
+::view-transition-group(mascote){
+  animation-duration: .6s;
+  animation-timing-function: cubic-bezier(.2, .8, .2, 1);
+}
+
+html.fb body{
+  animation: .45s cubic-bezier(.2, .8, .2, 1) both entrar;
+}
+
+html.fb-saindo body{
+  animation: .3s ease both sair;
+}
+
+@media (prefers-reduced-motion: reduce){
+  ::view-transition-group(*),
+  ::view-transition-old(*),
+  ::view-transition-new(*){
+    animation: none !important;
+  }
+}

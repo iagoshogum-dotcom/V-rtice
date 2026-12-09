@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Carteira — Invest V</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
+  <link rel="stylesheet" href="/css/telaPrincipal.css">
+  <link rel="stylesheet" href="/css/transicao.css">
+  <script src="/js/progresso.js"></script>
+  <script src="/js/transicao.js" defer></script>
+  <script src="/js/menu.js" defer></script>
+  <script src="/js/carteira.js" defer></script>
+</head>
+<body>
+  <div class="app">
+    <aside id="menu" class="menu"></aside>
+
+    <main class="conteudo">
+      <header class="topo">
+        <div>
+          <h1>Carteira</h1>
+          <p>Seu dinheiro e o extrato de tudo que você fez.</p>
+        </div>
+      </header>
+
+      <section class="resumo">
+        <div><span>Saldo disponível</span><strong id="saldo" class="verde"></strong></div>
+        <div><span>Investido (valor de compra)</span><strong id="investido"></strong></div>
+        <div><span>Total</span><strong id="total"></strong></div>
+      </section>
+
+      <h2 class="secao">Extrato</h2>
+      <div class="tabela-wrap">
+        <table>
+          <thead><tr><th>Data</th><th>Descrição</th><th class="num">Valor</th></tr></thead>
+          <tbody id="extrato"></tbody>
+        </table>
+        <p class="vazio" id="semExtrato" hidden>Ainda não há movimentações. Faça uma aula ou uma compra no simulador.</p>
+      </div>
+    </main>
+  </div>
+</body>
+</html>

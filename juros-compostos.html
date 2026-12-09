@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aula 2 — Juros compostos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/aula.css">
+  <link rel="stylesheet" href="/css/transicao.css">
+  <script src="/js/progresso.js"></script>
+  <script src="/js/transicao.js" defer></script>
+  <script src="/js/juros-compostos.js" defer></script>
+</head>
+<body>
+  <main class="pagina">
+
+    <header class="cabecalho">
+      <a href="aprender.html" class="voltar">← Voltar para Aprender</a>
+      <span class="etiqueta">Aula 2 · Aula + Simulação</span>
+      <h1>Juros compostos</h1>
+    </header>
+
+    <!-- PARTE DIDÁTICA -->
+    <section class="licao">
+      <article class="topico">
+        <span class="numero">1</span>
+        <h2>O que são juros?</h2>
+        <p>Juros são o <strong>prêmio</strong> que o seu dinheiro rende por ficar investido. Se você investe R$ 1.000 a 1% ao mês, ganha R$ 10 no primeiro mês.</p>
+      </article>
+
+      <article class="topico">
+        <span class="numero">2</span>
+        <h2>Juros simples</h2>
+        <p>Rendem sempre em cima do valor <strong>que você colocou</strong>. Todo mês vêm os mesmos R$ 10, e o crescimento é uma linha reta.</p>
+      </article>
+
+      <article class="topico">
+        <span class="numero">3</span>
+        <h2>Juros compostos</h2>
+        <p>Rendem em cima do valor <strong>mais os juros anteriores</strong>: é o juro sobre juros. No segundo mês você ganha R$ 10,10, no terceiro um pouco mais, e a curva vai se entortando para cima.</p>
+      </article>
+
+      <article class="topico">
+        <span class="numero">4</span>
+        <h2>O tempo é o segredo</h2>
+        <p>No começo a diferença é pequena. Depois de muitos anos, os compostos ficam <strong>muito</strong> à frente. Por isso começar cedo, mesmo com pouco, vale tanto.</p>
+      </article>
+    </section>
+
+    <!-- SIMULAÇÃO -->
+    <section class="simulacao">
+      <div class="sim-topo">
+        <div>
+          <span class="etiqueta">Simulação · sem dinheiro real</span>
+          <h2>Veja o dinheiro crescer</h2>
+          <p class="explica">Mude os valores e clique em <strong>Simular</strong>. O gráfico compara guardar sem render, juros simples e juros compostos. Os números aqui são de treino, e rendimentos reais variam.</p>
+        </div>
+      </div>
+
+      <div class="campos">
+        <label>Valor inicial (R$)<input type="number" id="inicial" min="0" step="100" value="1000"></label>
+        <label>Aporte por mês (R$)<input type="number" id="aporte" min="0" step="50" value="100"></label>
+        <label>Rendimento ao ano (%)<input type="number" id="taxa" min="0.1" max="100" step="0.5" value="12"></label>
+        <label>Prazo (anos)<input type="number" id="anos" min="1" max="40" step="1" value="10"></label>
+        <button type="button" class="principal" id="simular">Simular</button>
+      </div>
+
+      <p class="aviso" id="aviso"></p>
+
+      <div class="painel">
+        <div class="legenda">
+          <span><i style="background:#9ca3af"></i> Guardado sem render</span>
+          <span><i style="background:#c26bd6"></i> Juros simples</span>
+          <span><i style="background:#2ecc8f"></i> Juros compostos</span>
+        </div>
+
+        <canvas id="grafico"></canvas>
+
+        <div class="medidores quatro">
+          <div><span>Você colocou</span><strong id="mInvestido">—</strong></div>
+          <div><span>Juros simples</span><strong id="mSimples">—</strong></div>
+          <div><span>Juros compostos</span><strong id="mComposto" class="alta">—</strong></div>
+          <div><span>Compostos a mais</span><strong id="mDif" class="alta">—</strong></div>
+        </div>
+      </div>
+
+      <!-- PERGUNTA FINAL -->
+      <section class="quiz" id="quiz" hidden>
+        <h3>Pergunta para fechar a aula</h3>
+        <p>Depois de muitos anos, qual opção tende a render mais?</p>
+        <div class="opcoes">
+          <button type="button" data-r="a">Juros simples</button>
+          <button type="button" data-r="b">Juros compostos</button>
+          <button type="button" data-r="c">As duas rendem igual</button>
+        </div>
+        <p class="feedback" id="feedback"></p>
+      </section>
+
+      <section class="resultado" id="resultado" hidden>
+        <h3>✅ Aula concluída!</h3>
+        <p>Você viu na prática o efeito do juro sobre juros. Quanto mais tempo, maior a diferença.</p>
+        <p class="moral">Lembrete: rendimentos reais não são garantidos nem constantes. Esta simulação usa uma taxa fixa só para ensinar o conceito.</p>
+        <div class="acoes">
+          <a href="aprender.html" class="link">Voltar para Aprender</a>
+        </div>
+      </section>
+    </section>
+
+    <section class="dica">
+      <img src="/img/mascote.png" alt="">
+      <p id="dica">Leia as 4 ideias e depois faça a sua simulação!</p>
+    </section>
+
+  </main>
+</body>
+</html>
