@@ -1,0 +1,72 @@
+
+.rodape{     
+  width: 100%;
+  padding: 32px 24px 20px;
+  margin-top: 100px;
+  background: var(--card, var(--fundo2, #20062c));
+  border-top: 1px solid var(--borda, #4b1c5e);
+  color: var(--suave, #e3d8e9);
+  font-size: .88rem;
+  line-height: 1.5;
+
+  .rodape-conteudo{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 24px;
+    margin: 0 auto;
+  }
+
+  h2{
+    margin-bottom: 10px;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    font-size: 1rem;
+    color: var(--texto, #fff);
+  }
+
+  ul{
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    list-style: none;
+  }
+
+  a{
+    color: var(--roxo-claro, #c26bd6);
+    text-decoration: none;
+
+    &:hover{
+      text-decoration: underline;
+    }
+
+    &:focus-visible{
+      outline: 2px solid var(--roxo-claro, #c26bd6);
+      outline-offset: 3px;
+      border-radius: 4px;
+    }
+  }
+  .rodape-membros{
+    ul{
+      gap: 4px;
+      display: flex;
+      flex-direction: row;
+    }
+  }
+  .rodape-redes{
+    ul{
+      gap: 4px;
+      margin-left: 100px;
+    }
+  }
+  .redes-titulo{
+    margin-left: 100px;
+  }
+
+  .rodape-direitos{
+    max-width: 1100px;
+    margin: 24px auto 0;
+    padding-top: 16px;
+    border-top: 1px solid var(--borda, #4b1c5e);
+    text-align: center;
+    font-size: .8rem;
+  }
+}

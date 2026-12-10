@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aula 3 — Poupança vs. renda fixa</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/aula.css">
+  <link rel="stylesheet" href="/css/transicao.css">
+  <script src="/js/progresso.js"></script>
+  <script src="/js/transicao.js" defer></script>
+  <script src="/js/renda-fixa.js" defer></script>
+</head>
+<body>
+  <main class="pagina">
+
+    <header class="cabecalho">
+      <a href="aprender.html" class="voltar">← Voltar para Aprender</a>
+      <span class="etiqueta">Aula 3 · Aula + Simulação</span>
+      <h1>Poupança vs. renda fixa</h1>
+    </header>
+
+    <!-- PARTE DIDÁTICA -->
+    <section class="licao">
+      <article class="topico">
+        <span class="numero">1</span>
+        <h2>Como funciona a poupança</h2>
+        <p>É a mais conhecida: dinheiro disponível a qualquer momento e <strong>sem imposto de renda</strong>. Quando a Selic está acima de 8,5% ao ano, ela rende <strong>0,5% ao mês</strong> (cerca de 6,17% ao ano) mais a TR.</p>
+      </article>
+
+      <article class="topico">
+        <span class="numero">2</span>
+        <h2>O que é renda fixa</h2>
+        <p>Você <strong>empresta</strong> o dinheiro a um banco (CDB) ou ao governo (Tesouro Selic) e recebe juros por isso. Muitos acompanham a Selic, a taxa básica de juros do país.</p>
+      </article>
+
+      <article class="topico">
+        <span class="numero">3</span>
+        <h2>Imposto e segurança</h2>
+        <p>A renda fixa paga imposto <strong>só sobre o lucro</strong>, e ele cai com o tempo: 22,5% até 6 meses, 20% até 1 ano, 17,5% até 2 anos e 15% depois. O FGC protege CDB e poupança até R$ 250 mil por CPF em cada instituição.</p>
+      </article>
+
+      <article class="topico">
+        <span class="numero">4</span>
+        <h2>Ganhar da inflação</h2>
+        <p>Um bom investimento rende <strong>mais que a inflação</strong>, senão o dinheiro até cresce, mas compra menos. O CDI anda colado na Selic, e "100% do CDI" é uma forma comum de indicar o rendimento do CDB.</p>
+      </article>
+    </section>
+
+    <!-- SIMULAÇÃO -->
+    <section class="simulacao">
+      <div class="sim-topo">
+        <div>
+          <span class="etiqueta">Simulação · sem dinheiro real</span>
+          <h2>Onde o seu dinheiro rende mais?</h2>
+          <p class="explica">Os valores abaixo são <strong>exemplos</strong>. A Selic muda a cada reunião do Copom, então confira a atual no site do Banco Central. Os resultados já descontam o imposto de renda. A TR da poupança foi considerada zero e a taxa de custódia do Tesouro foi ignorada.</p>
+        </div>
+      </div>
+
+      <div class="campos">
+        <label>Valor guardado (R$)<input type="number" id="valor" min="100" step="100" value="10000"></label>
+        <label>Prazo (meses)<input type="number" id="meses" min="1" max="60" step="1" value="24"></label>
+        <label>Selic de exemplo (% ao ano)<input type="number" id="selic" min="1" max="30" step="0.25" value="13.75"></label>
+        <label>CDB (% do CDI)<input type="number" id="pct" min="50" max="150" step="5" value="100"></label>
+        <label>Inflação (% ao ano)<input type="number" id="infl" min="0" max="30" step="0.5" value="4.5"></label>
+        <button type="button" class="principal" id="simular">Simular</button>
+      </div>
+
+      <p class="aviso" id="aviso"></p>
+
+      <div class="painel">
+        <div class="legenda">
+          <span><i style="background:#fbbf24"></i> Poupança</span>
+          <span><i style="background:#2ecc8f"></i> CDB (líquido)</span>
+          <span><i style="background:#c26bd6"></i> Tesouro Selic (líquido)</span>
+          <span><i style="background:#9ca3af"></i> Inflação (para não perder poder de compra)</span>
+        </div>
+
+        <canvas id="grafico"></canvas>
+
+        <div class="medidores">
+          <div><span>Poupança</span><strong id="mPoup">—</strong></div>
+          <div><span>CDB líquido</span><strong id="mCdb" class="alta">—</strong></div>
+          <div><span>Tesouro Selic líquido</span><strong id="mTes">—</strong></div>
+        </div>
+
+        <p class="explica" id="resumo"></p>
+      </div>
+
+      <!-- PERGUNTA FINAL -->
+      <section class="quiz" id="quiz" hidden>
+        <h3>Pergunta para fechar a aula</h3>
+        <p>Por que a poupança costuma perder para a renda fixa quando os juros estão altos?</p>
+        <div class="opcoes">
+          <button type="button" data-r="a">Porque a poupança paga muito imposto</button>
+          <button type="button" data-r="b">Porque ela rende uma taxa baixa e quase fixa, enquanto a renda fixa acompanha a Selic</button>
+          <button type="button" data-r="c">Porque não dá para sacar o dinheiro da poupança</button>
+        </div>
+        <p class="feedback" id="feedback"></p>
+      </section>
+
+      <section class="resultado" id="resultado" hidden>
+        <h3>✅ Aula concluída!</h3>
+        <p>Você comparou poupança, CDB e Tesouro Selic já com imposto e inflação.</p>
+        <p class="moral">Lembrete: isto é só educação, não recomendação de investimento. Taxas, prazos e regras mudam, e cada produto tem as suas condições. Confira sempre antes de investir de verdade.</p>
+        <div class="acoes">
+          <a href="aprender.html" class="link">Voltar para Aprender</a>
+        </div>
+      </section>
+    </section>
+
+    <section class="dica">
+      <img src="/img/mascote.png" alt="">
+      <p id="dica">Leia as 4 ideias e depois compare as opções!</p>
+    </section>
+
+  </main>
+</body>
+</html>

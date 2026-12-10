@@ -10,10 +10,14 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" crossorigin="anonymous" referrerpolicy="no-referrer">
   <link rel="stylesheet" href="/css/telaPrincipal.css">
   <link rel="stylesheet" href="/css/transicao.css">
+  <link rel="stylesheet" href="/css/rodape.css">
+  <link rel="stylesheet" href="/css/cursor.css">
+  <script src="/js/cursor.js" defer></script>
   <script src="/js/progresso.js" defer></script>
   <script src="/js/transicao.js" defer></script>
   <script src="/js/menu.js" defer></script>
   <script src="/js/principal.js" defer></script>
+  
 </head>
 <body>
   <div class="app">
@@ -39,6 +43,40 @@
 
       <h2 class="secao">Suas aulas</h2>
       <section class="grade" id="aulas"></section>
+
+      <footer class="rodape">
+  <div class="rodape-conteudo">
+
+    <section>
+      <h2>Vertice</h2>
+      <p>Plataforma educativa de investimentos com aulas e simulações sem dinheiro real.</p>
+    </section>
+    <section class="rodape-membros">
+      <h2>Equipe</h2>
+      <ul>
+        <li>Iago — desenvolvimento</li>
+        <li>Nome do integrante 2 — função</li>
+        <li>Nome do integrante 3 — função</li>
+      </ul>
+    </section>
+
+    <section class="rodape-redes">
+      <h2 class="redes-titulo">Redes</h2>
+      <ul>
+        <li><a href="https://github.com/" target="_blank" rel="noopener">GitHub do projeto</a></li>
+        <li><a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn</a></li>
+      </ul>
+    </section>
+
+  </div>
+
+  <p class="rodape-direitos">
+    © <span id="ano">2026</span> Invest V. Projeto educacional, todos os direitos reservados.
+    As simulações usam dinheiro fictício e não são recomendação de investimento.
+  </p>
+
+  <script>document.getElementById("ano").textContent = new Date().getFullYear();</script>
+</footer>
     </main>
   </div>
 </body>
