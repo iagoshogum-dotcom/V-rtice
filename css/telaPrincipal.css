@@ -1,6 +1,4 @@
-/* =========================================================
-   1) VARIÁVEIS (tema escuro e claro)
-   ========================================================= */
+
 :root{
   --roxo: rgb(141, 9, 158);
   --roxo-claro: #c26bd6;
@@ -92,9 +90,7 @@ input{
 .vermelho{ color: var(--vermelho); }
 
 
-/* =========================================================
-   2) LAYOUT E MENU LATERAL
-   ========================================================= */
+/* barra lateral */
 .app{
   display: grid;
   grid-template-columns: 240px 1fr;
@@ -188,9 +184,7 @@ input{
 }
 
 
-/* =========================================================
-   3) CARDS, RESUMOS E TABELAS
-   ========================================================= */
+/* CARDS, RESUMOS E TABELAS */
 .resumo{
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
@@ -337,18 +331,14 @@ h2.secao{
 }
 
 
-/* =========================================================
-   4) APRENDER (busca)
-   ========================================================= */
+/* APRENDER  */
 #busca{
   width: 100%;
   max-width: 460px;
 }
 
 
-/* =========================================================
-   5) SIMULADOR (bolsa)
-   ========================================================= */
+/* SIMULADOR  */
 .bolsa{
   display: grid;
   grid-template-columns: 300px 1fr;
@@ -435,9 +425,7 @@ h2.secao{
 }
 
 
-/* =========================================================
-   6) CONFIGURAÇÕES
-   ========================================================= */
+/* CONFIGURAÇÕES */
 .opcao{
   display: flex;
   justify-content: space-between;

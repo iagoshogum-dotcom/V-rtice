@@ -12,6 +12,7 @@
     ["simulador.html",     "fa-chart-line","Simulador"],
     ["carteira.html",      "fa-wallet",    "Carteira"],
     ["configuracoes.html", "fa-gear",      "Configurações"],
+    ["","fa-people-carry-box","Sobre"]
   ];
 
   const atual = location.pathname.split("/").pop() || "principal.html";
