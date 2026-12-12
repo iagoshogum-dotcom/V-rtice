@@ -8,6 +8,18 @@
   --borda: #4b1c5e;
   --verde: #2ecc8f;
   --vermelho: #ef4444;
+  --campo: #000;
+}
+
+
+:root[data-tema="claro"]{
+  --fundo2: #fff;
+  --fundo3: #f4ebf7;
+  --texto: #2a0a35;
+  --suave: #6b4a78;
+  --borda: #e2cdea;
+  --roxo-claro: #8d099e;
+  --campo: #faf5fc;
 }
 
 *{
@@ -126,7 +138,7 @@ button{
   }
 
   strong{
-    color: #fff;
+    color: var(--texto);
   }
 }
 
@@ -199,7 +211,7 @@ button{
   input{
     width: 140px;
     padding: 10px 12px;
-    background: #000;
+    background: var(--campo);
     color: var(--texto);
     border: 1px solid var(--borda);
     border-radius: 8px;
@@ -281,7 +293,7 @@ button{
 #grafico{
   width: 100%;
   height: 300px;
-  background: var(--fundo3);
+  background: #14031c;      /* o gráfico fica escuro nos dois temas (linhas claras) */
   border: 1px solid var(--borda);
   border-radius: 12px;
 }
@@ -386,7 +398,7 @@ button{
   input{
     width: 100%;
     padding: 10px 12px;
-    background: #000;
+    background: var(--campo);
     color: var(--texto);
     border: 1px solid var(--borda);
     border-radius: 8px;

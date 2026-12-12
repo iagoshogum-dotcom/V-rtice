@@ -12,15 +12,15 @@
     ["simulador.html",     "fa-chart-line","Simulador"],
     ["carteira.html",      "fa-wallet",    "Carteira"],
     ["configuracoes.html", "fa-gear",      "Configurações"],
-    ["","fa-people-carry-box","Sobre"]
+    ["sobre.html",         "fa-circle-info","Sobre"],
   ];
 
   const atual = location.pathname.split("/").pop() || "principal.html";
 
   menu.innerHTML = `
     <div class="marca">
-      <img src="/img/mascote.png" alt="">
-      <h2>Vertice</h2>
+      <img src="/img/mascote.png" alt="Logo do Vertice">
+      <h2>ertice</h2>
     </div>
 
     <nav>
