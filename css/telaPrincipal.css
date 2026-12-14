@@ -469,32 +469,80 @@ h2.secao{
 }
 
 
-/* CELULAR */
 @media (max-width: 760px){
   .app{
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);   
   }
+
 
   .menu{
     position: static;
     height: auto;
+    max-height: none;
+    min-width: 0;
     flex-direction: row;
     flex-wrap: wrap;
     align-items: center;
-    padding: 14px;
+    gap: 10px 12px;
+    padding: 12px 14px;
+    border-right: 0;
+    border-bottom: 1px solid var(--borda);
 
+    .marca{
+      flex-shrink: 0;
+
+      img{
+        width: 36px;
+      }
+
+      h2{
+        font-size: 1.1rem;
+      }
+    }
+
+    
     nav{
+      order: 3;
+      flex: 1 1 100%;
       flex-direction: row;
+      gap: 4px;
       overflow-x: auto;
+      padding-bottom: 4px;
+
+      a{
+        flex-shrink: 0;
+        white-space: nowrap;
+        padding: 10px 14px;
+      }
+    }
+
+    #sair{
+      width: auto;
+      margin-left: auto;
+      padding: 8px 14px;
     }
   }
 
   .conteudo{
+    min-width: 0;
     padding: 18px;
+    gap: 18px;
+  }
+
+  .topo h1{
+    font-size: 1.5rem;
+  }
+
+  .grade{
+    grid-template-columns: 1fr;
   }
 
   .bolsa{
     grid-template-columns: 1fr;
+  }
+
+  .negocio{
+    padding: 14px;
   }
 }
 

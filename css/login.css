@@ -100,7 +100,7 @@ body{
   max-width: 340px;
   overflow: visible;
 
-  /* corpo: flutua parado; treme quando faz força; pula quando fica feliz */
+  /* treme quando faz força, pula quando fica feliz */
   #v{
     transform-origin: 240px 400px;
     animation: flutuar 2.4s ease-in-out infinite alternate;

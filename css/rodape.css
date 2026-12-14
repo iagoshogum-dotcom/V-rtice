@@ -97,3 +97,17 @@
   }
 
 }
+
+@media (max-width: 760px){
+  .rodape{
+    padding: 24px 18px 16px;
+
+    .rodape-conteudo{
+      grid-template-columns: 1fr;
+    }
+  }
+}
+
+body:has(> .rodape){
+  grid-template-rows: 1fr auto;
+}

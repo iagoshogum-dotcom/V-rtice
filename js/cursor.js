@@ -20,7 +20,26 @@
 
 
   document.documentElement.classList.add("cursor-custom");
+  document.documentElement.classList.add("cursor-custom");
+
+const CHAVE_POSICAO = "cursorPos";
+let salva = null;
+
+try{
+  salva = JSON.parse(sessionStorage.getItem(CHAVE_POSICAO));
+}
+catch{
+  salva = null;
+}
+
+if(salva && typeof salva.x === "number"){
+  cursor.style.left = `${salva.x - 7.5}px`;
+  cursor.style.top = `${salva.y - 7.5}px`;
+  ultimo = { x: salva.x, y: salva.y };
+}
+else{
   cursor.style.opacity = "0";
+}
 
 
   /*  SEGUIR O MOUSE E DEIXAR RASTRO */
@@ -42,6 +61,8 @@
     
     cursor.style.left = `${e.clientX - 7.5}px`;
     cursor.style.top = `${e.clientY - 7.5}px`;
+    sessionStorage.setItem(CHAVE_POSICAO, JSON.stringify({ x: e.clientX, y: e.clientY }));
+
 
     const andou = Math.hypot(e.clientX - ultimo.x, e.clientY - ultimo.y);
 
