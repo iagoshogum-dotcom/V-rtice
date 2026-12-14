@@ -3,6 +3,13 @@
   --roxo: rgb(141, 9, 158);
   --texto: rgb(247,253,251);
   --suave: rgb(227, 216, 233);
+    --gradiente-claro: linear-gradient(
+  120deg,
+  #fcfcfc,
+  #e8d8e9,
+  #d0b4d8,
+  #77549c
+);
   --fundo: #f4ebf7;
   --fundo2: #20062c;
   --fundo3: black;
@@ -21,7 +28,7 @@ body{
   place-items: center;          
   padding: 24px;
   font-family: "Inter", sans-serif;
-  background: var(--fundo);
+  background: var(--gradiente-claro);
   color: var(--texto);
   line-height: 1.5;
 }

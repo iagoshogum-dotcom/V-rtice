@@ -1,4 +1,4 @@
-/* INÍCIO – só mostra o progresso (sem interação com os cards) */
+/* INÍCIO */
 (function(){
 
   const P = window.Progresso;

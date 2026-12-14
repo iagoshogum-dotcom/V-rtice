@@ -13,6 +13,13 @@
 
 
 :root[data-tema="claro"]{
+    --gradiente-claro: linear-gradient(
+  120deg,
+  #f3f0f5,
+  #e6bce9,
+  #d0b4d8,
+  #77549c
+);
   --fundo2: #fff;
   --fundo3: #f4ebf7;
   --texto: #2a0a35;

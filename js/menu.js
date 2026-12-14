@@ -20,7 +20,7 @@
   menu.innerHTML = `
     <div class="marca">
       <img src="/img/mascote.png" alt="Logo do Vertice">
-      <h2>ertice</h2>
+      <h2>Ertice</h2>
     </div>
 
     <nav>

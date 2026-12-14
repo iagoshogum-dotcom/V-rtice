@@ -5,6 +5,13 @@
   --texto: #2a0a35;
   --suave: #6b4a78;
   --fundo: #f4ebf7;
+   --gradiente-claro: linear-gradient(
+  120deg,
+  #fcfcfc,
+  #e8d8e9,
+  #d0b4d8,
+  #77549c
+);
 }
 
 *{
@@ -19,7 +26,7 @@ body{
   place-items: center;
   padding: 24px;
   font-family: "Inter", sans-serif;
-  background: var(--fundo);
+  background: var(--gradiente-claro);
   color: var(--texto);
   line-height: 1.5;
 }

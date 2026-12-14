@@ -4,8 +4,21 @@
   --roxo-claro: #c26bd6;
   --verde: #2ecc8f;
   --vermelho: #ef4444;
-
   --fundo: #14031c;
+   --gradiente-claro: linear-gradient(
+  120deg,
+  #fcfcfc,
+  #e8d8e9,
+  #d0b4d8,
+  #77549c
+);
+--gradiente-escuro: linear-gradient(
+  135deg,
+  #14031c 0%,
+  #20062c 40%,
+  #290633 70%,
+  #14031c 100%
+);
   --card: #20062c;
   --texto: rgb(247,253,251);
   --suave: rgb(227, 216, 233);
@@ -32,10 +45,15 @@
 body{
   min-height: 100vh;
   font-family: "Inter", sans-serif;
-  background: var(--fundo);
+  background: var(--gradiente-escuro);
+  background-attachment: fixed;
   color: var(--texto);
+  
 }
-
+:root[data-tema="claro"] body{
+  background: var(--gradiente-claro);
+  background-attachment: fixed;
+}
 a{
   color: var(--roxo-claro);
   text-decoration: none;
@@ -112,7 +130,6 @@ input{
   .marca{
     display: flex;
     align-items: center;
-    gap: 10px;
 
     img{
       width: 44px;
@@ -121,6 +138,7 @@ input{
     h2{
       font-family: "Plus Jakarta Sans", sans-serif;
       font-size: 1.3rem;
+      color: #8d099e;
     }
   }
 
@@ -471,7 +489,7 @@ h2.secao{
 
 @media (max-width: 760px){
   .app{
-    grid-template-columns: minmax(0, 1fr);   
+    grid-template-columns: minmax(0, 1fr);  
   }
 
 
