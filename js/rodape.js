@@ -18,7 +18,7 @@
           <h2>Equipe</h2>
           <ul>
             <li>Iago E. Escobar — <span id="desen">desenvolvimento</span></li>
-            <li>Jaqueline de Souza da costa — <span id="css">css</span></li>
+            <li>Jaqueline de S. da costa — <span id="css">css</span></li>
             <li>Débora Alves de Castro — <span id="js">js</span></li>
           </ul>
         </section>
